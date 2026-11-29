@@ -1,10 +1,10 @@
-# Domain hacks One-Word Domains (1,459)
+# Domain hacks One-Word Domains (1,464)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_home).
 
 1,000 real domain hacks one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 1,459 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 1,464 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/hacks](https://unique.domains/domains/hacks?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_page)
 
@@ -35,7 +35,7 @@ The first 20 rows of the file, in the file's order.
 | sibl.ing      | premium   | $672.95        | $672.95       | high           | low    | 7      |
 | blacki.sh     | available | $39.99         | $47.99        | high           | low    | 8      |
 | blast.ing     | premium   | $3,000.20      | $3,900        | high           | low    | 8      |
-| trimm.ing     | premium   | $150.20        | —             | high           | low    | 8      |
+| trimm.ing     | premium   | $155.45        | $155.45       | high           | low    | 8      |
 | falte.red     | available | $8.48          | $18.83        | low            | low    | 8      |
 | shap.ing      | premium   | $845           | $845          | high           | low    | 7      |
 | plann.ing     | premium   | $3,105.20      | $3,105.20     | high           | medium | 8      |
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 1,459 names in the live list today.
+- The files hold 1,000 rows of the 1,464 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
