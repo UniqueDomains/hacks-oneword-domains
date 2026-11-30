@@ -1,10 +1,10 @@
-# Domain hacks One-Word Domains (1,464)
+# Domain hacks One-Word Domains (1,593)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_home).
 
 1,000 real domain hacks one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 1,464 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 1,593 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/hacks](https://unique.domains/domains/hacks?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_page)
 
@@ -38,7 +38,9 @@ The first 20 rows of the file, in the file's order.
 | trimm.ing     | premium   | $155.45        | $155.45       | high           | low    | 8      |
 | falte.red     | available | $8.48          | $18.83        | low            | low    | 8      |
 | shap.ing      | premium   | $845           | $845          | high           | low    | 7      |
+| dayti.me      | resell    | —              | —             | high           | low    | 7      |
 | plann.ing     | premium   | $3,105.20      | $3,105.20     | high           | medium | 8      |
+| shroveti.de   | available | $3.83          | $3.83         | high           | low    | 10     |
 | pulsebe.at    | available | $10.99         | $10.99        | high           | low    | 9      |
 | chas.ing      | premium   | $1,300.20      | $1,690        | high           | low    | 7      |
 | starr.ing     | premium   | $3,105.20      | $3,105.20     | high           | low    | 8      |
@@ -46,10 +48,8 @@ The first 20 rows of the file, in the file's order.
 | griev.ing     | premium   | $90.20         | $112.50       | medium         | low    | 8      |
 | bloods.hot    | available | $41.60         | $41.60        | medium         | low    | 9      |
 | uninju.red    | available | $9.48          | $28.48        | high           | low    | 9      |
-| undulat.us    | available | $6.50          | $6.50         | high           | low    | 9      |
-| undy.ing      | premium   | $90.20         | $112.50       | medium         | low    | 7      |
-| moorga.me     | available | $9.99          | $19.99        | high           | high   | 8      |
-| cherryst.one  | premium   | $1,107         | $1,107        | high           | low    | 11     |
+| mitomyc.in    | available | $7.95          | $7.95         | high           | low    | 9      |
+| f.law         | resell    | —              | —             | high           | low    | 4      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 1,464 names in the live list today.
+- The files hold 1,000 rows of the 1,593 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
