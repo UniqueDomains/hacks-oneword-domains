@@ -1,10 +1,10 @@
-# Domain hacks One-Word Domains (1,593)
+# Domain hacks One-Word Domains (1,736)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_home).
 
 1,000 real domain hacks one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 1,593 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 1,736 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/hacks](https://unique.domains/domains/hacks?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_page)
 
@@ -34,6 +34,7 @@ The first 20 rows of the file, in the file's order.
 | proui.de      | available | $5.99          | $5.99         | high           | low    | 7      |
 | sibl.ing      | premium   | $672.95        | $672.95       | high           | low    | 7      |
 | blacki.sh     | available | $39.99         | $47.99        | high           | low    | 8      |
+| hirsuto.id    | available | $18.11         | $18.11        | medium         | low    | 9      |
 | blast.ing     | premium   | $3,000.20      | $3,900        | high           | low    | 8      |
 | trimm.ing     | premium   | $155.45        | $155.45       | high           | low    | 8      |
 | falte.red     | available | $8.48          | $18.83        | low            | low    | 8      |
@@ -49,7 +50,6 @@ The first 20 rows of the file, in the file's order.
 | bloods.hot    | available | $41.60         | $41.60        | medium         | low    | 9      |
 | uninju.red    | available | $9.48          | $28.48        | high           | low    | 9      |
 | mitomyc.in    | available | $7.95          | $7.95         | high           | low    | 9      |
-| f.law         | resell    | —              | —             | high           | low    | 4      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 1,593 names in the live list today.
+- The files hold 1,000 rows of the 1,736 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
