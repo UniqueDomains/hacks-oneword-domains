@@ -1,10 +1,10 @@
-# Domain hacks One-Word Domains (1,736)
+# Domain hacks One-Word Domains (1,919)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_home).
 
 1,000 real domain hacks one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 1,736 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 1,919 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/hacks](https://unique.domains/domains/hacks?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_page)
 
@@ -28,28 +28,28 @@ Also on Kaggle, with every list: [One-Word Domains: Brandable, Short and More](h
 
 The first 20 rows of the file, in the file's order.
 
-| domain        | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| ------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| selfportra.it | available | $6.60          | $5.45         | high           | low    | 13     |
-| proui.de      | available | $5.99          | $5.99         | high           | low    | 7      |
-| sibl.ing      | premium   | $672.95        | $672.95       | high           | low    | 7      |
-| blacki.sh     | available | $39.99         | $47.99        | high           | low    | 8      |
-| hirsuto.id    | available | $18.11         | $18.11        | medium         | low    | 9      |
-| blast.ing     | premium   | $3,000.20      | $3,900        | high           | low    | 8      |
-| trimm.ing     | premium   | $155.45        | $155.45       | high           | low    | 8      |
-| falte.red     | available | $8.48          | $18.83        | low            | low    | 8      |
-| shap.ing      | premium   | $845           | $845          | high           | low    | 7      |
-| dayti.me      | resell    | —              | —             | high           | low    | 7      |
-| plann.ing     | premium   | $3,105.20      | $3,105.20     | high           | medium | 8      |
-| shroveti.de   | available | $3.83          | $3.83         | high           | low    | 10     |
-| pulsebe.at    | available | $10.99         | $10.99        | high           | low    | 9      |
-| chas.ing      | premium   | $1,300.20      | $1,690        | high           | low    | 7      |
-| starr.ing     | premium   | $3,105.20      | $3,105.20     | high           | low    | 8      |
-| dog.fish      | resell    | —              | —             | high           | low    | 7      |
-| griev.ing     | premium   | $90.20         | $112.50       | medium         | low    | 8      |
-| bloods.hot    | available | $41.60         | $41.60        | medium         | low    | 9      |
-| uninju.red    | available | $9.48          | $28.48        | high           | low    | 9      |
-| mitomyc.in    | available | $7.95          | $7.95         | high           | low    | 9      |
+| domain            | status    | purchase_price | renewal_price | attractiveness | demand | length |
+| ----------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
+| selfportra.it     | available | $6.60          | $5.45         | high           | low    | 13     |
+| neuropepti.de     | available | $3.95          | $3.95         | high           | low    | 12     |
+| general.education | resell    | —              | —             | high           | medium | 17     |
+| proui.de          | available | $5.99          | $5.99         | high           | low    | 7      |
+| sibl.ing          | premium   | $672.95        | $672.95       | high           | low    | 7      |
+| blacki.sh         | available | $39.99         | $47.99        | high           | low    | 8      |
+| hirsuto.id        | available | $18.11         | $18.11        | medium         | low    | 9      |
+| blast.ing         | premium   | $3,000.20      | $3,900        | high           | low    | 8      |
+| trimm.ing         | premium   | $155.45        | $155.45       | high           | low    | 8      |
+| falte.red         | available | $8.48          | $18.83        | low            | low    | 8      |
+| shap.ing          | premium   | $845           | $845          | high           | low    | 7      |
+| dayti.me          | resell    | —              | —             | high           | low    | 7      |
+| plann.ing         | premium   | $3,105.20      | $3,105.20     | high           | medium | 8      |
+| shroveti.de       | available | $3.83          | $3.83         | high           | low    | 10     |
+| pulsebe.at        | available | $10.99         | $10.99        | high           | low    | 9      |
+| virulo.me         | available | $1.79          | $16.72        | high           | low    | 8      |
+| chas.ing          | premium   | $1,300.20      | $1,690        | high           | low    | 7      |
+| starr.ing         | premium   | $3,105.20      | $3,105.20     | high           | low    | 8      |
+| dog.fish          | resell    | —              | —             | high           | low    | 7      |
+| griev.ing         | premium   | $90.20         | $112.50       | medium         | low    | 8      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 1,736 names in the live list today.
+- The files hold 1,000 rows of the 1,919 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
