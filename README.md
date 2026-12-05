@@ -1,10 +1,10 @@
-# Domain hacks One-Word Domains (2,192)
+# Domain hacks One-Word Domains (2,420)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_home).
 
 1,000 real domain hacks one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 2,192 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 2,420 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/hacks](https://unique.domains/domains/hacks?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_page)
 
@@ -22,34 +22,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/hacks-oneword-
 print(df.head())
 ```
 
-Also on Kaggle, with every list: [One-Word Domains: Brandable, Short and More](https://www.kaggle.com/datasets/uniquedomains/one-word-domain-lists).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domain-lists"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domain-lists"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain            | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| ----------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| selfportra.it     | available | $6.60          | $5.45         | high           | low    | 13     |
-| neuropepti.de     | available | $3.95          | $3.95         | high           | low    | 12     |
-| general.education | resell    | —              | —             | high           | medium | 17     |
-| proui.de          | available | $5.99          | $5.99         | high           | low    | 7      |
-| sibl.ing          | premium   | $672.95        | $672.95       | high           | low    | 7      |
-| blacki.sh         | available | $39.99         | $47.99        | high           | low    | 8      |
-| hirsuto.id        | available | $18.11         | $18.11        | medium         | low    | 9      |
-| blast.ing         | premium   | $3,000.20      | $3,900        | high           | low    | 8      |
-| trimm.ing         | premium   | $155.45        | $155.45       | high           | low    | 8      |
-| falte.red         | available | $8.48          | $18.83        | low            | low    | 8      |
-| shap.ing          | premium   | $845           | $845          | high           | low    | 7      |
-| dayti.me          | resell    | —              | —             | high           | low    | 7      |
-| plann.ing         | premium   | $3,105.20      | $3,105.20     | high           | medium | 8      |
-| shroveti.de       | available | $3.83          | $3.83         | high           | low    | 10     |
-| pulsebe.at        | available | $10.99         | $10.99        | high           | low    | 9      |
-| virulo.me         | available | $1.79          | $16.72        | high           | low    | 8      |
-| chas.ing          | premium   | $1,300.20      | $1,690        | high           | low    | 7      |
-| starr.ing         | premium   | $3,105.20      | $3,105.20     | high           | low    | 8      |
-| dog.fish          | resell    | —              | —             | high           | low    | 7      |
-| griev.ing         | premium   | $90.20         | $112.50       | medium         | low    | 8      |
+| domain        | status    | purchase_price | renewal_price | demand | length |
+| ------------- | --------- | -------------- | ------------- | ------ | ------ |
+| a.social      | available | —              | —             | low    | 7      |
+| a.store       | premium   | $6,468.95      | $25,875.20    | low    | 6      |
+| abal.one      | premium   | $1,107         | $1,107        | low    | 7      |
+| abjudg.ing    | available | $10.55         | $10.55        | low    | 9      |
+| ablespla.in   | available | $5.97          | $5.97         | low    | 10     |
+| ac.credit     | premium   | $128.70        | $128.70       | low    | 8      |
+| acade.my      | resell    | —              | —             | low    | 7      |
+| acced.ing     | available | $10.55         | $10.55        | low    | 8      |
+| accord.ing    | premium   | $13,000        | $13,000       | low    | 9      |
+| accoutr.ing   | available | $10.55         | $10.55        | low    | 10     |
+| accumulat.io  | available | $44.99         | $59.99        | low    | 11     |
+| ach.ing       | premium   | $650.20        | $812.50       | low    | 6      |
+| acidophil.us  | available | $5.49          | $7.99         | low    | 11     |
+| acidophilo.us | available | $6.99          | $10.99        | low    | 12     |
+| act.ing       | premium   | $32,750.27     | $32,750.27    | low    | 6      |
+| adagiet.to    | available | $20.70         | $20.70        | low    | 9      |
+| admoni.sh     | available | $32.10         | $48.15        | low    | 8      |
+| advertis.ing  | premium   | $1,345.70      | $1,345.70     | medium | 11     |
+| affect.ing    | premium   | $10,917.11     | $10,917.11    | low    | 9      |
+| afre.sh       | resell    | —              | —             | low    | 6      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 2,192 names in the live list today.
+- The files hold 1,000 rows of the 2,420 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
