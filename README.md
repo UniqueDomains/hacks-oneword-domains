@@ -1,10 +1,10 @@
-# Domain hacks One-Word Domains (3,121)
+# Domain hacks One-Word Domains (3,370)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_home).
 
 1,000 real domain hacks one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 3,121 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 3,370 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/hacks](https://unique.domains/domains/hacks?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_page)
 
@@ -30,7 +30,6 @@ The first 20 names of the file in alphabetical order.
 
 | domain        | status    | purchase_price | renewal_price | demand | length |
 | ------------- | --------- | -------------- | ------------- | ------ | ------ |
-| a.store       | premium   | $6,468.95      | $25,875.20    | low    | 6      |
 | abal.one      | premium   | $1,107         | $1,107        | low    | 7      |
 | ablespla.in   | available | $5.97          | $5.97         | low    | 10     |
 | ac.credit     | premium   | $128.70        | $128.70       | low    | 8      |
@@ -46,7 +45,8 @@ The first 20 names of the file in alphabetical order.
 | act.ing       | premium   | $32,750.27     | $32,750.27    | low    | 6      |
 | adagiet.to    | available | $20.70         | $20.70        | low    | 9      |
 | adipohorm.one | available | $6.41          | $19.87        | low    | 12     |
-| advertis.ing  | premium   | $1,690         | $1,690        | medium | 11     |
+| advertis.ing  | premium   | $1,345.70      | $1,345.70     | medium | 11     |
+| aeolidi.id    | available | $20.75         | $20.75        | low    | 9      |
 | ag.ing        | premium   | $39,000        | $39,000       | low    | 5      |
 | agelai.us     | available | $4.14          | $6.48         | low    | 8      |
 | aggress.in    | available | $9.98          | $11.98        | low    | 9      |
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 3,121 names in the live list today.
+- The files hold 1,000 rows of the 3,370 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
