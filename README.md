@@ -1,10 +1,10 @@
-# Domain hacks One-Word Domains (3,370)
+# Domain hacks One-Word Domains (3,561)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_home).
 
 1,000 real domain hacks one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 3,370 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 3,561 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/hacks](https://unique.domains/domains/hacks?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_page)
 
@@ -33,23 +33,23 @@ The first 20 names of the file in alphabetical order.
 | abal.one      | premium   | $1,107         | $1,107        | low    | 7      |
 | ablespla.in   | available | $5.97          | $5.97         | low    | 10     |
 | ac.credit     | premium   | $128.70        | $128.70       | low    | 8      |
-| acade.my      | resell    | —              | —             | low    | 7      |
-| acced.ing     | available | $10.55         | $10.55        | low    | 8      |
+| acade.my      | resell    | —              | —             | medium | 7      |
 | accord.ing    | premium   | $13,000        | $13,000       | low    | 9      |
 | accoutr.ing   | available | $10.55         | $10.55        | low    | 10     |
 | accumulat.io  | available | $44.99         | $59.99        | low    | 11     |
-| acetaldehy.de | available | $5.99          | $5.99         | low    | 12     |
+| acervul.us    | available | $5.98          | $10.98        | low    | 9      |
 | ach.ing       | premium   | $650.20        | $812.50       | low    | 6      |
-| acidophil.us  | available | $5.49          | $7.99         | low    | 11     |
+| acidophil.us  | available | $6.50          | $6.50         | low    | 11     |
 | acidophilo.us | available | $6.99          | $10.99        | low    | 12     |
 | act.ing       | premium   | $32,750.27     | $32,750.27    | low    | 6      |
+| acyl.group    | available | $27            | $25.99        | low    | 10     |
 | adagiet.to    | available | $20.70         | $20.70        | low    | 9      |
+| adap.id       | resell    | —              | —             | low    | 6      |
+| aderm.in      | available | $5.97          | $5.97         | low    | 7      |
 | adipohorm.one | available | $6.41          | $19.87        | low    | 12     |
 | advertis.ing  | premium   | $1,345.70      | $1,345.70     | medium | 11     |
+| aegypi.us     | available | $4.14          | $6.48         | low    | 8      |
 | aeolidi.id    | available | $20.75         | $20.75        | low    | 9      |
-| ag.ing        | premium   | $39,000        | $39,000       | low    | 5      |
-| agelai.us     | available | $4.14          | $6.48         | low    | 8      |
-| aggress.in    | available | $9.98          | $11.98        | low    | 9      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 3,370 names in the live list today.
+- The files hold 1,000 rows of the 3,561 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
