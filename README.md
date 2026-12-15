@@ -1,10 +1,10 @@
-# Domain hacks One-Word Domains (4,361)
+# Domain hacks One-Word Domains (4,622)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_home).
 
 1,000 real domain hacks one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 4,361 names; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 4,622 names; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/hacks](https://unique.domains/domains/hacks?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_page)
 
@@ -40,9 +40,9 @@ The first 20 names of the file in alphabetical order.
 | acidophil.us  | available | $6.50          | $6.50         | low    | 11     |
 | acidophilo.us | available | $6.99          | $10.99        | low    | 12     |
 | act.ing       | premium   | $32,750.27     | $32,750.27    | low    | 6      |
+| actinosto.me  | available | $8.70          | $15.53        | low    | 11     |
 | acyl.group    | available | $27            | $25.99        | low    | 10     |
 | adagiet.to    | available | $20.70         | $20.70        | low    | 9      |
-| adap.id       | resell    | —              | —             | low    | 6      |
 | aderm.in      | available | $5.97          | $5.97         | low    | 7      |
 | adipohorm.one | available | $6.41          | $19.87        | low    | 12     |
 | adiponect.in  | available | $5.97          | $5.97         | low    | 11     |
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 4,361 names in the live list.
+- The files hold 1,000 rows of the 4,622 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
