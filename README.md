@@ -1,10 +1,10 @@
-# Domain hacks One-Word Domains (5,457)
+# Domain hacks One-Word Domains (5,572)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_home).
 
 1,000 real domain hacks one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 5,457 names; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 5,572 names; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/hacks](https://unique.domains/domains/hacks?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_page)
 
@@ -32,11 +32,11 @@ The first 20 names of the file in alphabetical order.
 | ------------- | --------- | -------------- | ------------- | ------ | ------ |
 | abal.one      | premium   | $1,107         | $1,107        | low    | 7      |
 | ac.credit     | premium   | $128.70        | $128.70       | low    | 8      |
+| ac.si         | resell    | —              | —             | low    | 4      |
 | acade.my      | resell    | —              | —             | medium | 7      |
 | accoutr.ing   | available | $10.55         | $10.55        | low    | 10     |
-| accumulat.io  | available | $44.99         | $59.99        | low    | 11     |
+| accumulat.io  | available | $37.49         | $69.99        | low    | 11     |
 | acervul.us    | available | $5.98          | $10.98        | low    | 9      |
-| ach.ing       | premium   | $650.20        | $812.50       | low    | 6      |
 | acidophilo.us | available | $6.99          | $10.99        | low    | 12     |
 | act.ing       | premium   | $30,000.20     | $32,750.27    | low    | 6      |
 | acte.me       | resell    | —              | —             | low    | 6      |
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 5,457 names in the live list.
+- The files hold 1,000 rows of the 5,572 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
