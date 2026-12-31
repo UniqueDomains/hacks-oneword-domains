@@ -1,10 +1,10 @@
-# Domain hacks One-Word Domains (7,892)
+# Domain hacks One-Word Domains (7,998)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_home).
 
 1,000 real domain hacks one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 7,892 names; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/hacks) holds 7,998 names; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/hacks](https://unique.domains/domains/hacks?utm_source=github&utm_medium=referral&utm_campaign=repo_hacks_oneword_domains&utm_content=top_page)
 
@@ -35,7 +35,7 @@ The first 20 names of the file in alphabetical order.
 | acade.my      | resell    | —              | —             | medium | 7      |
 | accumulat.io  | available | $37.49         | $69.99        | low    | 11     |
 | acervul.us    | available | $5.98          | $10.98        | low    | 9      |
-| acidophilo.us | available | $6.99          | $10.99        | low    | 12     |
+| acidophilo.us | available | $6.50          | $6.50         | low    | 12     |
 | acras.in      | available | $5.97          | $5.97         | low    | 7      |
 | acros.in      | available | $7.95          | $7.95         | low    | 7      |
 | actinosto.me  | available | $8.70          | $15.53        | low    | 11     |
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 7,892 names in the live list.
+- The files hold 1,000 rows of the 7,998 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
